@@ -1,0 +1,129 @@
+{
+"burgers":[
+  {
+    "id": "classic-beef",
+    "title": "Classic Beef Burger",
+    "description": "Juicy beef patty with customizable buns, toppings, and sauces."
+  },
+  {
+    "id": "grilled-chicken",
+    "title": "Grilled Chicken Burger",
+    "description": "Light and tasty grilled chicken with fresh toppings."
+  }
+],
+    "steps": [
+      {
+        "id": 1,
+        "burgerId": "classic-beef",
+        "stepNumber": 1,
+        "type": "multiple-choice",
+        "key": "bun",
+        "label": "Bun type",
+        "instruction": "Choose your bun",
+        "options": ["Sesame", "Brioche", "Lettuce Wrap"]
+      },
+      {
+        "id": 2,
+        "burgerId": "classic-beef",
+        "stepNumber": 2,
+        "type": "multiple-choice",
+        "key": "protein",
+        "label": "Protein",
+        "instruction": "Choose your protein",
+        "options": ["Single Beef Patty", "Double Beef Patty", "Plant-Based Patty"]
+      },
+      {
+        "id": 3,
+        "burgerId": "classic-beef",
+        "stepNumber": 3,
+        "type": "text",
+        "key": "sauceAmount",
+        "label": "Sauce servings",
+        "instruction": "How many sauce servings would you like? (0–5)",
+        "feedback": {
+          "type": "max",
+          "limit": 3,
+          "message": "Too much sauce might overpower the flavor!"
+        }
+      },
+      {
+        "id": 4,
+        "burgerId": "classic-beef",
+        "stepNumber": 4,
+        "type": "multiple-choice",
+        "key": "sauce",
+        "label": "Sauce",
+        "instruction": "Pick your main sauce",
+        "options": ["Ketchup & Mayo", "Smoky BBQ", "Spicy Chipotle"]
+      },
+      {
+        "id": 5,
+        "burgerId": "classic-beef",
+        "stepNumber": 5,
+        "type": "image-selection",
+        "key": "presentation",
+        "label": "Presentation style",
+        "instruction": "Choose your burger presentation style",
+        "imageOptions": [
+          { "url": "img/classic1.jpg", "label": "Classic Stack" },
+          { "url": "img/classic2.jpg", "label": "Tall & Loaded" },
+          { "url": "img/classic3.jpg", "label": "Minimal & Neat" }
+        ]
+      },
+      {
+        "id": 6,
+        "burgerId": "grilled-chicken",
+        "stepNumber": 1,
+        "type": "multiple-choice",
+        "key": "bun",
+        "label": "Bun type",
+        "instruction": "Choose your bun",
+        "options": ["Sesame", "Whole Wheat", "Lettuce Wrap"]
+      },
+      {
+        "id": 7,
+        "burgerId": "grilled-chicken",
+        "stepNumber": 2,
+        "type": "multiple-choice",
+        "key": "protein",
+        "label": "Protein",
+        "instruction": "Choose your chicken style",
+        "options": ["Grilled Chicken Breast", "Crispy Chicken", "Spicy Grilled Chicken"]
+      },
+      {
+        "id": 8,
+        "burgerId": "grilled-chicken",
+        "stepNumber": 3,
+        "type": "multiple-choice",
+        "key": "toppings",
+        "label": "Toppings",
+        "instruction": "Pick a topping",
+        "options": ["Lettuce & Tomato", "Pickles & Onions", "Coleslaw Mix"]
+      },
+      {
+        "id": 9,
+        "burgerId": "grilled-chicken",
+        "stepNumber": 4,
+        "type": "multiple-choice",
+        "key": "extras",
+        "label": "Extras",
+        "instruction": "Add an extra boost",
+        "options": ["Cheddar Cheese", "Bacon", "Avocado", "No extras"]
+      },
+      {
+        "id": 10,
+        "burgerId": "grilled-chicken",
+        "stepNumber": 5,
+        "type": "image-selection",
+        "key": "presentation",
+        "label": "Presentation style",
+        "instruction": "Choose your burger presentation style",
+        "imageOptions": [
+          { "url": "img/chicken1.jpg", "label": "Light & Fresh" },
+          { "url": "img/chicken2.jpg", "label": "Loaded & Melty" },
+          { "url": "img/chicken3.jpg", "label": "Crispy Focus" }
+        ]
+      }
+    ]
+  }
+  
